@@ -1,0 +1,34 @@
+name = "fsignal"
+version = "0.1.0"
+license = "MIT"
+author = "Fortran Signals and Slots Library"
+maintainer = "maintainer@example.com"
+copyright = "2025"
+description = "A modern Fortran implementation of signals and slots pattern"
+categories = ["patterns", "event-handling"]
+keywords = ["signals", "slots", "events", "callbacks"]
+homepage = "https://github.com/example/fsignal"
+  
+[build]
+auto-executables = true
+auto-tests = true
+auto-examples = true
+
+[dependencies]
+
+[dev-dependencies]
+
+[[test]]
+name = "test_signals"
+source-dir = "test"
+main = "test_signals.f90"
+
+[[example]]
+name = "basic_usage"
+source-dir = "example"
+main = "basic_usage.f90"
+
+[[example]]
+name = "button_click"
+source-dir = "example"
+main = "button_click.f90"
